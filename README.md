@@ -142,7 +142,7 @@ adb install -r demo/build/outputs/apk/debug/demo-debug.apk
 - 在线：<https://userwq666.github.io/all-skip/demo/>
 - 提交包：`交互演示.html`（与仓库同源）
 
-操作：`↑` / `Enter` = 音量上键，`Esc` = 忽略，`1`–`7` 切场景，`R` 重置；也可以点「自动演示」，约 50 秒走完 7 场。右侧会同步显示链路状态与 `decisions.csv`。
+操作：`↑` / `Enter` = 音量上键，`Esc` = 忽略，`1`–`7` 切场景，`R` 重置；也可以点「自动演示」，约 50 秒走完 7 场。右侧会同步显示链路状态与 `decisions.csv`。建议用 Chrome / Edge 打开，按 `F11` 全屏；语音走浏览器自带 TTS，没有中文音色时字幕仍完整显示。
 
 > 这是**交互仿真**，用于讲清流程，不是真机录屏；真机录屏、APK 与源码在 [Releases](https://github.com/userwq666/all-skip/releases)。
 
