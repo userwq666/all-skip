@@ -1,0 +1,26 @@
+# Gradle / Android 构建产物
+.gradle/
+build/
+/local.properties
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+captures/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+server/.env
+
+# 本地构建/交付产物
+dist/
+*.apk
+.DS_Store
+
+# 临时
+*.log
+probe_*/
+docs/shots/last-upload*.jpg

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">无障碍跳过助手</string>
+    <string name="service_label">无障碍跳过助手</string>
+    <string name="service_description">识别当前页面上的广告或弹窗，把可关闭的位置播报给用户，由用户确认后执行。</string>
+</resources>

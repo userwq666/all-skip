@@ -1,0 +1,22 @@
+* text=auto
+
+*.kt text
+*.kts text
+*.py text
+*.md text
+*.json text
+*.xml text
+*.yml text
+*.yaml text
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.sh text eol=lf
+gradlew text eol=lf
+
+gradle-wrapper.jar binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.apk binary
+*.pptx binary
+*.mp4 binary
