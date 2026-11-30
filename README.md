@@ -225,7 +225,7 @@ python -c "import ast, pathlib; [ast.parse(p.read_text(encoding='utf-8')) for p 
 - Android 构建：**BUILD SUCCESSFUL，66 tasks，约 40 秒**。
 - 主程序 APK：10,503,665 字节，SHA256 `3E69B2A8…3CBE2`。
 - 服务端：`/health` 实测返回 `ok:true`；**没有 pytest**，`/analyze` 的验证来自真实调用与 `docs/test-matrix.md` 记录。
-- CI：`.github/workflows/android.yml` 用 JDK 21 跑 `testDebugUnitTest` 与 `assembleDebug`，并上传 APK；另有一个只做源码解析的服务端 job。工作流命令与上面一致，首次推送后以 Actions 页面结果为准。
+- CI：`.github/workflows/android.yml` 已实际跑过：build job（JDK 21）通过 `testDebugUnitTest` 与 `assembleDebug` 并上传 APK，server job 的依赖安装与 AST 解析也通过（run [`46423765949`](https://github.com/userwq666/all-skip/actions/runs/46423765949)）。
 
 ---
 
