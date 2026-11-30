@@ -134,6 +134,18 @@ adb install -r demo/build/outputs/apk/debug/demo-debug.apk
 
 > 两个最常见的坑：服务必须用 `--host 0.0.0.0` 启动，否则模拟器连不进来；应用范围不勾选任何应用时，助手不会在任何界面出现——这是有意的默认值。
 
+### 3.3 现场演示（交互仿真，不是真机录屏）
+
+如果现场不方便装 APK 或开模拟器，仓库里有一份**单文件、离线可双击**的网页演示，按真机的 7 个场景复刻「发现 → 确认 → 点击 → 校验」，规则失败才走视觉兜底：
+
+- 仓库内：`docs/demo/index.html`
+- 在线：<https://userwq666.github.io/all-skip/demo/>
+- 提交包：`交互演示.html`（与仓库同源）
+
+操作：`↑` / `Enter` = 音量上键，`Esc` = 忽略，`1`–`7` 切场景，`R` 重置；也可以点「自动演示」，约 50 秒走完 7 场。右侧会同步显示链路状态与 `decisions.csv`。
+
+> 这是**交互仿真**，用于讲清流程，不是真机录屏；真机录屏、APK 与源码在 [Releases](https://github.com/userwq666/all-skip/releases)。
+
 ---
 
 ## 4. 已验证的完整链路
@@ -258,7 +270,8 @@ a11y-skip/
 │   ├── 目标使用者测试.md
 │   ├── 反馈与修改.md
 │   ├── 路演_5页.pptx
-│   └── shots/                            # 实测截图与 scene XML
+│   ├── shots/                            # 实测截图与 scene XML
+│   └── demo/index.html                   # 单文件离线交互演示（GitHub Pages 入口）
 ├── .github/workflows/android.yml         # CI：单测 + 构建 + 上传 APK
 ├── gradle/wrapper/                       # Gradle 8.13 wrapper
 ├── LICENSE                               # MIT
